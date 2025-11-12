@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Roller</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="themeToggle">🌙</button>
+    
+    <div id="container">
+        <h1>Dice Battle Game</h1>
+        <div style="display: flex;justify-content: space-around;">
+            <h1 id="Player1">pl1</h1>
+            <h1 id="Player2">pl2</h1>
+        </div>
+        <div class="controls">
+            <label for="diceCount">How many dice? (1-6):</label>
+            <input type="number" id="diceCount" min="1" max="6" value="3">
+            <button id="rollBtn">Roll Dice</button>
+        </div>
+
+        <div class="dice-big-area">
+            <div id="diceArea1" class="dice-area"></div>
+            <hr style="height:100px; border-left:2px solid #333; margin: 0 20px; display:inline-block; vertical-align:middle;">
+            <div id="diceArea2" class="dice-area"></div>
+        </div>
+        <div class="sum-big-area">
+            <div id="sumArea1" class="sum-area"></div>
+            <div id="sumArea2" class="sum-area"></div>
+        </div>
+        <div id="Win-area"></div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
